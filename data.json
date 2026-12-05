@@ -1,0 +1,1307 @@
+{
+ "version": 1,
+ "budget": 69090,
+ "bank": 50800,
+ "categories": [
+  "Kitchen",
+  "A-Appliances",
+  "B-Cookware",
+  "C-Cutlery",
+  "D-Utensils",
+  "E-Tools",
+  "F-Organization",
+  "Furnishings",
+  "Decor",
+  "Grocery",
+  "Vegetables",
+  "Others",
+  "Later"
+ ],
+ "items": [
+  {
+   "id": "t1",
+   "name": "Stove - Three-burner gas stove",
+   "qty": "1",
+   "cats": [
+    "Kitchen",
+    "A-Appliances"
+   ],
+   "planned": 7000,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart/Appliance Store-Sonovision"
+  },
+  {
+   "id": "t2",
+   "name": "Sheer Curtains",
+   "qty": "2 Pairs",
+   "cats": [
+    "Furnishings"
+   ],
+   "planned": 4000,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Amazon"
+  },
+  {
+   "id": "t3",
+   "name": "Mixer - butterfly or based on budget",
+   "qty": "1",
+   "cats": [
+    "Kitchen",
+    "A-Appliances"
+   ],
+   "planned": 3500,
+   "paid": 3300,
+   "bought": true,
+   "boughtOn": "",
+   "note": "",
+   "where": "Amazon"
+  },
+  {
+   "id": "t4",
+   "name": "Fry Pan - Nonstick/Stainless steel - Offline",
+   "qty": "1",
+   "cats": [
+    "Kitchen",
+    "B-Cookware"
+   ],
+   "planned": 3000,
+   "paid": 1000,
+   "bought": true,
+   "boughtOn": "",
+   "note": "",
+   "where": "HomeCentre"
+  },
+  {
+   "id": "t5",
+   "name": "Lamp - Living Room",
+   "qty": "",
+   "cats": [
+    "Decor",
+    "Later"
+   ],
+   "planned": 3000,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Amazon"
+  },
+  {
+   "id": "t6",
+   "name": "Storage Containers - Boxes, Cylindrical - Glass and Plastic - based on Grocery Items and Qty",
+   "qty": "Set",
+   "cats": [
+    "Kitchen",
+    "F-Organization"
+   ],
+   "planned": 3000,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "DMart"
+  },
+  {
+   "id": "t7",
+   "name": "Kadai - Stainless steel",
+   "qty": "1",
+   "cats": [
+    "Kitchen",
+    "B-Cookware"
+   ],
+   "planned": 2800,
+   "paid": 2700,
+   "bought": true,
+   "boughtOn": "",
+   "note": "",
+   "where": "HomeCentre"
+  },
+  {
+   "id": "t8",
+   "name": "Cooker - Stainless steel",
+   "qty": "1",
+   "cats": [
+    "Kitchen",
+    "B-Cookware"
+   ],
+   "planned": 2500,
+   "paid": 2320,
+   "bought": true,
+   "boughtOn": "",
+   "note": "",
+   "where": "Amazon"
+  },
+  {
+   "id": "t9",
+   "name": "Dinner set - Buy at local shops",
+   "qty": "1",
+   "cats": [
+    "Kitchen",
+    "C-Cutlery"
+   ],
+   "planned": 2500,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "DMart or elsewhere if not good at DMart"
+  },
+  {
+   "id": "t10",
+   "name": "Rice - 25Kg",
+   "qty": "25 Kg",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 2400,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t11",
+   "name": "Lamps - Bedrooms",
+   "qty": "3",
+   "cats": [
+    "Decor"
+   ],
+   "planned": 2000,
+   "paid": 2400,
+   "bought": true,
+   "boughtOn": "",
+   "note": "",
+   "where": "Amazon"
+  },
+  {
+   "id": "t12",
+   "name": "Kadai - Nonstick",
+   "qty": "",
+   "cats": [
+    "Kitchen",
+    "B-Cookware"
+   ],
+   "planned": 2000,
+   "paid": 1000,
+   "bought": true,
+   "boughtOn": "",
+   "note": "",
+   "where": "HomeCentre"
+  },
+  {
+   "id": "t13",
+   "name": "Tawa - Chapati pan",
+   "qty": "1",
+   "cats": [
+    "Kitchen",
+    "B-Cookware"
+   ],
+   "planned": 1500,
+   "paid": 1475,
+   "bought": true,
+   "boughtOn": "",
+   "note": "",
+   "where": "HomeCentre"
+  },
+  {
+   "id": "t14",
+   "name": "Tawa - Dosa pan",
+   "qty": "1",
+   "cats": [
+    "Kitchen",
+    "B-Cookware"
+   ],
+   "planned": 1500,
+   "paid": 1000,
+   "bought": true,
+   "boughtOn": "",
+   "note": "",
+   "where": "HomeCentre"
+  },
+  {
+   "id": "t15",
+   "name": "Tri-ply Stainless Steel Pot - for rice",
+   "qty": "1",
+   "cats": [
+    "Kitchen",
+    "B-Cookware"
+   ],
+   "planned": 1300,
+   "paid": 1380,
+   "bought": true,
+   "boughtOn": "",
+   "note": "",
+   "where": "HomeCentre"
+  },
+  {
+   "id": "t16",
+   "name": "Spice box / Masala dabba (పోపుల పెట్టె / మసాలా డబ్బా)",
+   "qty": "1",
+   "cats": [
+    "Kitchen",
+    "F-Organization"
+   ],
+   "planned": 1300,
+   "paid": 1100,
+   "bought": true,
+   "boughtOn": "",
+   "note": "",
+   "where": "HomeCentre"
+  },
+  {
+   "id": "t17",
+   "name": "Steel bowls - (x3) big, small and medium",
+   "qty": "3",
+   "cats": [
+    "Kitchen",
+    "B-Cookware"
+   ],
+   "planned": 1000,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "DMart"
+  },
+  {
+   "id": "t18",
+   "name": "Dish Drainer rack",
+   "qty": "1",
+   "cats": [
+    "Kitchen",
+    "E-Tools",
+    "F-Organization"
+   ],
+   "planned": 1000,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Steel Shop"
+  },
+  {
+   "id": "t19",
+   "name": "Bedsheets (cotton)",
+   "qty": "1",
+   "cats": [
+    "Furnishings"
+   ],
+   "planned": 900,
+   "paid": 900,
+   "bought": true,
+   "boughtOn": "",
+   "note": "",
+   "where": "Amazon"
+  },
+  {
+   "id": "t20",
+   "name": "Pillows - 2",
+   "qty": "2",
+   "cats": [
+    "Furnishings",
+    "Others",
+    "Later"
+   ],
+   "planned": 850,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t21",
+   "name": "Cushions",
+   "qty": "Set",
+   "cats": [
+    "Furnishings",
+    "Others",
+    "Later"
+   ],
+   "planned": 850,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Amazon"
+  },
+  {
+   "id": "t22",
+   "name": "Knife/ves - diff sizes",
+   "qty": "3",
+   "cats": [
+    "Kitchen",
+    "E-Tools"
+   ],
+   "planned": 800,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "DMart"
+  },
+  {
+   "id": "t23",
+   "name": "Eggs",
+   "qty": "30",
+   "cats": [
+    "Others"
+   ],
+   "planned": 800,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Market"
+  },
+  {
+   "id": "t24",
+   "name": "Other Vegetables",
+   "qty": "Approx 500g - 1Kg",
+   "cats": [
+    "Vegetables"
+   ],
+   "planned": 800,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Market"
+  },
+  {
+   "id": "t25",
+   "name": "Bucket, Mug",
+   "qty": "1 set",
+   "cats": [
+    "Others"
+   ],
+   "planned": 650,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t26",
+   "name": "Doormats - bathroom",
+   "qty": "3",
+   "cats": [
+    "Furnishings"
+   ],
+   "planned": 600,
+   "paid": 600,
+   "bought": true,
+   "boughtOn": "",
+   "note": "",
+   "where": "HomeCentre"
+  },
+  {
+   "id": "t27",
+   "name": "Carpet - Bedroom",
+   "qty": "2",
+   "cats": [
+    "Furnishings",
+    "Later"
+   ],
+   "planned": 600,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Amazon"
+  },
+  {
+   "id": "t28",
+   "name": "Doormat - Main door",
+   "qty": "2",
+   "cats": [
+    "Furnishings"
+   ],
+   "planned": 600,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t29",
+   "name": "Coffee powder",
+   "qty": "500g",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 600,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t30",
+   "name": "Tea cups set",
+   "qty": "1",
+   "cats": [
+    "Kitchen",
+    "D-Utensils"
+   ],
+   "planned": 600,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "DMart or Amazon"
+  },
+  {
+   "id": "t31",
+   "name": "Oil packet - Freedom Sunflower - 3L",
+   "qty": "3 Packets/3L",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 510,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t32",
+   "name": "Cutting / Chopping board (కూరగాయలు కోసే పీట / కటింగ్ బోర్డు)",
+   "qty": "1",
+   "cats": [
+    "Kitchen",
+    "E-Tools"
+   ],
+   "planned": 500,
+   "paid": 500,
+   "bought": true,
+   "boughtOn": "",
+   "note": "",
+   "where": "HomeCentre"
+  },
+  {
+   "id": "t33",
+   "name": "Ladles / Serving spoons (గంటెలు / గరిటెలు) - Buy at local shops",
+   "qty": "Set",
+   "cats": [
+    "Kitchen",
+    "E-Tools"
+   ],
+   "planned": 500,
+   "paid": 500,
+   "bought": true,
+   "boughtOn": "",
+   "note": "",
+   "where": "Amazon"
+  },
+  {
+   "id": "t34",
+   "name": "Blankets (x2)",
+   "qty": "2",
+   "cats": [
+    "Furnishings",
+    "Later"
+   ],
+   "planned": 500,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Amazon/Dmart"
+  },
+  {
+   "id": "t35",
+   "name": "Kitchen mats - dmart",
+   "qty": "Set",
+   "cats": [
+    "Furnishings",
+    "Kitchen"
+   ],
+   "planned": 500,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t36",
+   "name": "Chilli powder / Red chilli powder (కారం)",
+   "qty": "1 Kg",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 500,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t37",
+   "name": "Dry red chillies (ఎండు మిర్చి)",
+   "qty": "1 Kg",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 500,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t38",
+   "name": "Chocos",
+   "qty": "1 Kg",
+   "cats": [
+    "Grocery",
+    "Later"
+   ],
+   "planned": 480,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t39",
+   "name": "Ghee / Clarified butter (నెయ్యి)",
+   "qty": "500ml",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 450,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t40",
+   "name": "Glasses / Tumblers - Glass",
+   "qty": "4 ss + 4 glass",
+   "cats": [
+    "Kitchen",
+    "D-Utensils"
+   ],
+   "planned": 400,
+   "paid": 400,
+   "bought": true,
+   "boughtOn": "",
+   "note": "",
+   "where": "HomeCentre"
+  },
+  {
+   "id": "t41",
+   "name": "Dal ladle / Soup ladle (పప్పు గంటె / పప్పు గరిటె) - small, big",
+   "qty": "2",
+   "cats": [
+    "Kitchen",
+    "E-Tools"
+   ],
+   "planned": 400,
+   "paid": 286,
+   "bought": true,
+   "boughtOn": "",
+   "note": "",
+   "where": "Amazon"
+  },
+  {
+   "id": "t42",
+   "name": "Glasses / Tumblers (గ్లాసులు / లోటాలు)",
+   "qty": "4",
+   "cats": [
+    "D-Utensils"
+   ],
+   "planned": 400,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Steel Shop/Dmart"
+  },
+  {
+   "id": "t43",
+   "name": "Turmeric powder (పసుపు)",
+   "qty": "1 Kg",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 400,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t44",
+   "name": "Rolling board / Chakla (చపాతీ పీట)",
+   "qty": "1",
+   "cats": [
+    "Kitchen",
+    "E-Tools"
+   ],
+   "planned": 400,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "DMart or Steel shop"
+  },
+  {
+   "id": "t45",
+   "name": "Oil dispenser glass",
+   "qty": "1",
+   "cats": [
+    "Kitchen",
+    "E-Tools",
+    "D-Utensils"
+   ],
+   "planned": 400,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "DMart"
+  },
+  {
+   "id": "t46",
+   "name": "Garlic",
+   "qty": "1 Kg",
+   "cats": [
+    "Vegetables"
+   ],
+   "planned": 400,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Market"
+  },
+  {
+   "id": "t47",
+   "name": "Oats",
+   "qty": "1 Kg",
+   "cats": [
+    "Grocery",
+    "Later"
+   ],
+   "planned": 350,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t48",
+   "name": "Atta (Whole wheat flour) - గోధుమ పిండి - for Chapati - 2Kg",
+   "qty": "5 Kg",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 320,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t49",
+   "name": "Peanuts (వేరుశనగ / పల్లీలు)",
+   "qty": "2 Kg",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 320,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t50",
+   "name": "Butter (వెన్న)",
+   "qty": "500g",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 320,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t51",
+   "name": "Spoons, small and big + Fork",
+   "qty": "18 set",
+   "cats": [
+    "Kitchen",
+    "C-Cutlery"
+   ],
+   "planned": 300,
+   "paid": 300,
+   "bought": true,
+   "boughtOn": "",
+   "note": "",
+   "where": "HomeCentre"
+  },
+  {
+   "id": "t52",
+   "name": "Bathroom shelves",
+   "qty": "1 set",
+   "cats": [
+    "Others"
+   ],
+   "planned": 300,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Blinkit"
+  },
+  {
+   "id": "t53",
+   "name": "Measuring Cups",
+   "qty": "1",
+   "cats": [
+    "E-Tools",
+    "Kitchen"
+   ],
+   "planned": 300,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t54",
+   "name": "Danche Rolu",
+   "qty": "1",
+   "cats": [
+    "Kitchen",
+    "E-Tools"
+   ],
+   "planned": 300,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "DMart or Steel shop"
+  },
+  {
+   "id": "t55",
+   "name": "Mysore Sandal (x3)",
+   "qty": "3",
+   "cats": [
+    "Others"
+   ],
+   "planned": 280,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t56",
+   "name": "Tea powder",
+   "qty": "250g",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 220,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t57",
+   "name": "Flat spatula / Turner / Flipper (చలాకు / చెలాకు / అట్లకాడ) - dosa and chapati + wooden",
+   "qty": "2",
+   "cats": [
+    "Kitchen",
+    "E-Tools"
+   ],
+   "planned": 200,
+   "paid": 300,
+   "bought": true,
+   "boughtOn": "",
+   "note": "",
+   "where": "HomeCentre"
+  },
+  {
+   "id": "t58",
+   "name": "Vim Liquid",
+   "qty": "1",
+   "cats": [
+    "Others"
+   ],
+   "planned": 200,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t59",
+   "name": "Comfort",
+   "qty": "1",
+   "cats": [
+    "Others"
+   ],
+   "planned": 200,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t60",
+   "name": "Soap Dispenser",
+   "qty": "1",
+   "cats": [
+    "Others"
+   ],
+   "planned": 200,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Blinkit"
+  },
+  {
+   "id": "t61",
+   "name": "Red Gram (కందిపప్పు)",
+   "qty": "2 Kg",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 200,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t62",
+   "name": "Chana dal (శనగపప్పు)",
+   "qty": "1 Kg",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 200,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t63",
+   "name": "Puffed rice (బొరుగులు / మరమరాలు)",
+   "qty": "1 Kg",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 200,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t64",
+   "name": "Wooden dal masher / Churner (పప్పు గుత్తి)",
+   "qty": "1",
+   "cats": [
+    "Kitchen",
+    "E-Tools"
+   ],
+   "planned": 200,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "DMart or Steel shop"
+  },
+  {
+   "id": "t65",
+   "name": "Onions",
+   "qty": "3Kg",
+   "cats": [
+    "Vegetables"
+   ],
+   "planned": 200,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Market"
+  },
+  {
+   "id": "t66",
+   "name": "Bengal gram / Besan (శనగలు / శనగపిండి)",
+   "qty": "500g",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 170,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t67",
+   "name": "Sambar masala",
+   "qty": "200g",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 170,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t68",
+   "name": "Chicken masala",
+   "qty": "200g",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 140,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t69",
+   "name": "ఎండు కొబ్బరి (Copra/Endu Kobbari)",
+   "qty": "250 g",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 130,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t70",
+   "name": "Spices",
+   "qty": "As Required",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 300,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t71",
+   "name": "Tamarind (చింతపండు)",
+   "qty": "1 Kg",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 130,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t72",
+   "name": "Dustbin Covers",
+   "qty": "2 Packets",
+   "cats": [
+    "Others"
+   ],
+   "planned": 200,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t73",
+   "name": "Dust bins",
+   "qty": "2",
+   "cats": [
+    "Others"
+   ],
+   "planned": 500,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t74",
+   "name": "Urad dal (మినపప్పు)",
+   "qty": "1 Kg",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 120,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t75",
+   "name": "Coriander seeds (ధనియాలు) - 1Kg",
+   "qty": "1 Kg",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 120,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t76",
+   "name": "Meat masala",
+   "qty": "100g",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 120,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t77",
+   "name": "Cumin seeds (జీలకర్ర)",
+   "qty": "500g",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 100,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t78",
+   "name": "Jaggery (బెల్లం)",
+   "qty": "1 Kg",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 100,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t79",
+   "name": "Garam masala",
+   "qty": "200g",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 100,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t80",
+   "name": "Finger millet (రాగులు / తైదలు)",
+   "qty": "1 Kg",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 100,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t81",
+   "name": "Pepper (మిరియాలు)",
+   "qty": "100g",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 100,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t82",
+   "name": "Scrubber",
+   "qty": "1 set",
+   "cats": [
+    "Others"
+   ],
+   "planned": 80,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t83",
+   "name": "Mustard (ఆవాలు)",
+   "qty": "500g",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 80,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t84",
+   "name": "Moong dal (పెసరపప్పు) for kichidi",
+   "qty": "500g",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 80,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t85",
+   "name": "Frozen green peas (నిల్వ చేసిన పచ్చి బఠానీలు / ఫ్రోజెన్ గ్రీన్ పీస్)",
+   "qty": "500g",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 60,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t86",
+   "name": "Bread",
+   "qty": "1",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 55,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t87",
+   "name": "Fenugreek seeds (మెంతులు) - small packet",
+   "qty": "100g",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 50,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t88",
+   "name": "Curd / Yogurt (పెరుగు)",
+   "qty": "500g",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 50,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  },
+  {
+   "id": "t89",
+   "name": "Salt (ఉప్పు)",
+   "qty": "1 Kg",
+   "cats": [
+    "Grocery"
+   ],
+   "planned": 35,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "note": "",
+   "where": "Dmart"
+  }
+ ]
+}
