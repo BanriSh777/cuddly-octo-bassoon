@@ -290,9 +290,9 @@
     "C-Cutlery"
    ],
    "planned": 2500,
-   "paid": null,
-   "bought": false,
-   "boughtOn": "",
+   "paid": 2000,
+   "bought": true,
+   "boughtOn": "2026-12-05",
    "note": "",
    "where": "DMart or elsewhere if not good at DMart"
   },
