@@ -862,9 +862,9 @@
     "Grocery"
    ],
    "planned": 320,
-   "paid": null,
-   "bought": false,
-   "boughtOn": "",
+   "paid": 303,
+   "bought": true,
+   "boughtOn": "2026-12-05",
    "note": "",
    "where": "Dmart"
   },
@@ -876,9 +876,9 @@
     "Grocery"
    ],
    "planned": 320,
-   "paid": null,
-   "bought": false,
-   "boughtOn": "",
+   "paid": 390,
+   "bought": true,
+   "boughtOn": "2026-12-05",
    "note": "",
    "where": "Dmart"
   },
