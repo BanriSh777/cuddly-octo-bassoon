@@ -701,9 +701,9 @@
     "Grocery"
    ],
    "planned": 500,
-   "paid": null,
-   "bought": false,
-   "boughtOn": "",
+   "paid": 463,
+   "bought": true,
+   "boughtOn": "2026-12-05",
    "note": "",
    "where": "Dmart"
   },
