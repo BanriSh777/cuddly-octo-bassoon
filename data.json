@@ -440,9 +440,9 @@
     "Furnishings"
    ],
    "planned": 600,
-   "paid": null,
-   "bought": false,
-   "boughtOn": "",
+   "paid": 250,
+   "bought": true,
+   "boughtOn": "2026-12-05",
    "note": "",
    "where": "Dmart"
   },
