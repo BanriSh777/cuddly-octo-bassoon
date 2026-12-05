@@ -19,6 +19,18 @@
  ],
  "items": [
   {
+   "id": "imxa9wxmk",
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
+   "name": "Broomstick and dustpan",
+   "qty": "1",
+   "planned": 300,
+   "cats": [],
+   "note": "",
+   "where": ""
+  },
+  {
    "id": "imxa9w78h",
    "paid": 300,
    "bought": true,
