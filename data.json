@@ -383,9 +383,9 @@
     "Others"
    ],
    "planned": 650,
-   "paid": null,
-   "bought": false,
-   "boughtOn": "",
+   "paid": 440,
+   "bought": true,
+   "boughtOn": "2026-12-05",
    "note": "",
    "where": "Dmart"
   },
