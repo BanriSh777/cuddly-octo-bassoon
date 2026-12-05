@@ -23,9 +23,9 @@
    "paid": null,
    "bought": false,
    "boughtOn": "",
-   "name": "Grater",
+   "name": "Grater and slicer",
    "qty": "1",
-   "planned": 80,
+   "planned": 150,
    "cats": [
     "Kitchen",
     "E-Tools"
