@@ -762,9 +762,9 @@
     "E-Tools"
    ],
    "planned": 400,
-   "paid": null,
-   "bought": false,
-   "boughtOn": "",
+   "paid": 305,
+   "bought": true,
+   "boughtOn": "2026-12-05",
    "note": "",
    "where": "DMart or Steel shop"
   },
