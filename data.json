@@ -19,6 +19,21 @@
  ],
  "items": [
   {
+   "id": "imxa9ss43",
+   "paid": 210,
+   "bought": true,
+   "boughtOn": "2026-12-05",
+   "name": "Kitchen hanger",
+   "qty": "1",
+   "planned": 200,
+   "cats": [
+    "Kitchen",
+    "F-Organization"
+   ],
+   "note": "",
+   "where": "DMart"
+  },
+  {
    "id": "imxa9flcn",
    "paid": 280,
    "bought": true,
