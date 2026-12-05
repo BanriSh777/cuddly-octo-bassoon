@@ -543,9 +543,9 @@
     "Kitchen"
    ],
    "planned": 500,
-   "paid": null,
-   "bought": false,
-   "boughtOn": "",
+   "paid": 400,
+   "bought": true,
+   "boughtOn": "2026-12-05",
    "note": "",
    "where": "Dmart"
   },
