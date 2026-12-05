@@ -599,9 +599,9 @@
     "D-Utensils"
    ],
    "planned": 600,
-   "paid": null,
-   "bought": false,
-   "boughtOn": "",
+   "paid": 450,
+   "bought": true,
+   "boughtOn": "2026-12-05",
    "note": "",
    "where": "DMart or Amazon"
   },
