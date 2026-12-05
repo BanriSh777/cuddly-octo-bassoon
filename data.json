@@ -19,6 +19,36 @@
  ],
  "items": [
   {
+   "id": "imxa98w3p",
+   "paid": 80,
+   "bought": true,
+   "boughtOn": "2026-12-05",
+   "name": "Roti chimta",
+   "qty": "1",
+   "planned": 80,
+   "cats": [
+    "Kitchen",
+    "E-Tools"
+   ],
+   "note": "",
+   "where": "DMart"
+  },
+  {
+   "id": "imxa987d2",
+   "paid": 45,
+   "bought": true,
+   "boughtOn": "2026-12-05",
+   "name": "Tea Filter",
+   "qty": "1",
+   "planned": 50,
+   "cats": [
+    "Kitchen",
+    "E-Tools"
+   ],
+   "note": "",
+   "where": "DMart"
+  },
+  {
    "id": "imxa977ox",
    "paid": 110,
    "bought": true,
