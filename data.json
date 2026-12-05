@@ -19,6 +19,21 @@
  ],
  "items": [
   {
+   "id": "imxa9flcn",
+   "paid": 280,
+   "bought": true,
+   "boughtOn": "2026-12-05",
+   "name": "Veg Chopper",
+   "qty": "1",
+   "planned": 250,
+   "cats": [
+    "Kitchen",
+    "E-Tools"
+   ],
+   "note": "",
+   "where": "DMart"
+  },
+  {
    "id": "imxa99vmd",
    "paid": null,
    "bought": false,
