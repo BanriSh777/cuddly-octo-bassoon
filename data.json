@@ -20,9 +20,9 @@
  "items": [
   {
    "id": "imxa85ppu",
-   "paid": null,
-   "bought": false,
-   "boughtOn": "",
+   "paid": 800,
+   "bought": true,
+   "boughtOn": "2026-12-05",
    "name": "Laundry basket",
    "qty": "1",
    "planned": 650,
