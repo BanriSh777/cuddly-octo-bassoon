@@ -19,6 +19,20 @@
  ],
  "items": [
   {
+   "id": "imxa9w78h",
+   "paid": 300,
+   "bought": true,
+   "boughtOn": "2026-12-05",
+   "name": "Mop",
+   "qty": "1",
+   "planned": 300,
+   "cats": [
+    "Others"
+   ],
+   "note": "",
+   "where": "DMart"
+  },
+  {
    "id": "imxa9ss43",
    "paid": 210,
    "bought": true,
