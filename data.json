@@ -1296,14 +1296,14 @@
   {
    "id": "t79",
    "name": "Garam masala",
-   "qty": "200g",
+   "qty": "100g",
    "cats": [
     "Grocery"
    ],
    "planned": 100,
-   "paid": null,
-   "bought": false,
-   "boughtOn": "",
+   "paid": 65,
+   "bought": true,
+   "boughtOn": "2026-12-05",
    "note": "",
    "where": "Dmart"
   },
