@@ -20,145 +20,145 @@
  "items": [
   {
    "id": "imxa9wxmk",
+   "name": "Broomstick and dustpan",
+   "qty": "1",
+   "cats": [],
+   "planned": 300,
    "paid": null,
    "bought": false,
    "boughtOn": "",
-   "name": "Broomstick and dustpan",
-   "qty": "1",
-   "planned": 300,
-   "cats": [],
    "note": "",
    "where": ""
   },
   {
    "id": "imxa9w78h",
-   "paid": 300,
-   "bought": true,
-   "boughtOn": "2026-12-05",
    "name": "Mop",
    "qty": "1",
-   "planned": 300,
    "cats": [
     "Others"
    ],
+   "planned": 300,
+   "paid": 300,
+   "bought": true,
+   "boughtOn": "2026-12-05",
    "note": "",
    "where": "DMart"
   },
   {
    "id": "imxa9ss43",
-   "paid": 210,
-   "bought": true,
-   "boughtOn": "2026-12-05",
    "name": "Kitchen hanger",
    "qty": "1",
-   "planned": 200,
    "cats": [
     "Kitchen",
     "F-Organization"
    ],
+   "planned": 200,
+   "paid": 210,
+   "bought": true,
+   "boughtOn": "2026-12-05",
    "note": "",
    "where": "DMart"
   },
   {
    "id": "imxa9flcn",
-   "paid": 280,
-   "bought": true,
-   "boughtOn": "2026-12-05",
    "name": "Veg Chopper",
    "qty": "1",
-   "planned": 250,
    "cats": [
     "Kitchen",
     "E-Tools"
    ],
+   "planned": 250,
+   "paid": 280,
+   "bought": true,
+   "boughtOn": "2026-12-05",
    "note": "",
    "where": "DMart"
   },
   {
    "id": "imxa99vmd",
-   "paid": null,
-   "bought": false,
-   "boughtOn": "",
    "name": "Grater and slicer",
    "qty": "1",
-   "planned": 150,
    "cats": [
     "Kitchen",
     "E-Tools"
    ],
+   "planned": 150,
+   "paid": null,
+   "bought": false,
+   "boughtOn": "",
    "note": "",
    "where": "DMart"
   },
   {
    "id": "imxa98w3p",
-   "paid": 80,
-   "bought": true,
-   "boughtOn": "2026-12-05",
    "name": "Roti chimta",
    "qty": "1",
-   "planned": 80,
    "cats": [
     "Kitchen",
     "E-Tools"
    ],
+   "planned": 80,
+   "paid": 80,
+   "bought": true,
+   "boughtOn": "2026-12-05",
    "note": "",
    "where": "DMart"
   },
   {
    "id": "imxa987d2",
-   "paid": 45,
-   "bought": true,
-   "boughtOn": "2026-12-05",
    "name": "Tea Filter",
    "qty": "1",
-   "planned": 50,
    "cats": [
     "Kitchen",
     "E-Tools"
    ],
+   "planned": 50,
+   "paid": 45,
+   "bought": true,
+   "boughtOn": "2026-12-05",
    "note": "",
    "where": "DMart"
   },
   {
    "id": "imxa977ox",
-   "paid": 110,
-   "bought": true,
-   "boughtOn": "2026-12-05",
    "name": "Lemon Squeezer",
    "qty": "1",
-   "planned": 150,
    "cats": [
     "Kitchen",
     "E-Tools"
    ],
+   "planned": 150,
+   "paid": 110,
+   "bought": true,
+   "boughtOn": "2026-12-05",
    "note": "",
    "where": "DMart"
   },
   {
    "id": "imxa8yw8g",
-   "paid": 600,
-   "bought": true,
-   "boughtOn": "2026-12-05",
    "name": "Water bottles",
    "qty": "3",
-   "planned": 800,
    "cats": [
     "Others"
    ],
+   "planned": 800,
+   "paid": 600,
+   "bought": true,
+   "boughtOn": "2026-12-05",
    "note": "",
    "where": "DMart"
   },
   {
    "id": "imxa85ppu",
-   "paid": 800,
-   "bought": true,
-   "boughtOn": "2026-12-05",
    "name": "Laundry basket",
    "qty": "1",
-   "planned": 650,
    "cats": [
     "Others"
    ],
+   "planned": 650,
+   "paid": 800,
+   "bought": true,
+   "boughtOn": "2026-12-05",
    "note": "",
    "where": "DMart"
   },
@@ -1128,28 +1128,28 @@
   {
    "id": "t67",
    "name": "Sambar masala",
-   "qty": "200g",
+   "qty": "100g",
    "cats": [
     "Grocery"
    ],
    "planned": 170,
-   "paid": null,
-   "bought": false,
-   "boughtOn": "",
+   "paid": 125,
+   "bought": true,
+   "boughtOn": "2026-12-05",
    "note": "",
    "where": "Dmart"
   },
   {
    "id": "t68",
    "name": "Chicken masala",
-   "qty": "200g",
+   "qty": "100g",
    "cats": [
     "Grocery"
    ],
    "planned": 140,
-   "paid": null,
-   "bought": false,
-   "boughtOn": "",
+   "paid": 34,
+   "bought": true,
+   "boughtOn": "2026-12-05",
    "note": "",
    "where": "Dmart"
   },
@@ -1259,9 +1259,9 @@
     "Grocery"
    ],
    "planned": 120,
-   "paid": null,
-   "bought": false,
-   "boughtOn": "",
+   "paid": 60,
+   "bought": true,
+   "boughtOn": "2026-12-05",
    "note": "",
    "where": "Dmart"
   },
@@ -1441,9 +1441,9 @@
     "Grocery"
    ],
    "planned": 35,
-   "paid": null,
-   "bought": false,
-   "boughtOn": "",
+   "paid": 23,
+   "bought": true,
+   "boughtOn": "2026-12-05",
    "note": "",
    "where": "Dmart"
   }
