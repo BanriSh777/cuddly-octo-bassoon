@@ -19,6 +19,21 @@
  ],
  "items": [
   {
+   "id": "imxa977ox",
+   "paid": 110,
+   "bought": true,
+   "boughtOn": "2026-12-05",
+   "name": "Lemon Squeezer",
+   "qty": "1",
+   "planned": 150,
+   "cats": [
+    "Kitchen",
+    "E-Tools"
+   ],
+   "note": "",
+   "where": "DMart"
+  },
+  {
    "id": "imxa8yw8g",
    "paid": 600,
    "bought": true,
